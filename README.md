@@ -152,8 +152,3 @@ Login Page	Firewall Rules View
 This project is for educational purposes only.
 Not recommended for production without further hardening.
 
-👨‍💻 Author
-
-Your Name
-📧 your.email@example.com
-🔗 GitHub Profile
